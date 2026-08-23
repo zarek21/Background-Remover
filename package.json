@@ -1,0 +1,19 @@
+{
+  "name": "background-remover",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "process": "node index.js",
+    "watch": "node index.js --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@imgly/background-removal-node": "^1.4.5",
+    "chokidar": "^5.0.0"
+  }
+}
